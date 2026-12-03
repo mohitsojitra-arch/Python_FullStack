@@ -38,7 +38,7 @@ class DemoSpider(scrapy.Spider):
             "Author_Name": response.css('a.jsx-c6edd7357d784f76::text').get(),
             "Published_Date": response.css('meta[property="article:published_time"]::attr(content)').get(),
             "Article_Description": response.css('meta[name="description"]::attr(content)').get(),
-            "Article_Content": response.css("div.description p::text").getall(),
+            "Article_Content": response.css("div.description p::text").get(),
             "News_Category": response.css('meta[property="article:section"]::attr(content)').get(),
             "Featured_Image_URL": response.css('meta[property="og:image"]::attr(content)').get(),
         })
