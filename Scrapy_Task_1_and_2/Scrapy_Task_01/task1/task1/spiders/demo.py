@@ -7,6 +7,7 @@
 # News category   ---
 # Featured image URL (where available)   ---
 
+
 import scrapy
 
 class DemoSpider(scrapy.Spider):
