@@ -29,8 +29,7 @@ class DemoSpider(scrapy.Spider):
 
             if article_url:          
                 yield response.follow( article_url,callback=self.parse_article,meta={"article_data": article_data})
-            else:
-                yield article_data
+            
 
 
     def parse_article(self, response):
