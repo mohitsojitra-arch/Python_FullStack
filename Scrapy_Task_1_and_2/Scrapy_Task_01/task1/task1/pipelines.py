@@ -11,3 +11,4 @@ from itemadapter import ItemAdapter
 class Task1Pipeline:
     def process_item(self, item):
         return item
+
