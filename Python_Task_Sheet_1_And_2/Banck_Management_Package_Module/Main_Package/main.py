@@ -14,33 +14,39 @@
 # Use postgresql as database
 
 from Packages.Account_Package.Account_Module import Account
+from Packages.Bank_Package.Bank_Module import Bank
 from Packages.Validation_Package.User_Login_Validation import Login_Validation
 from Packages.Operation_Package.Add_Money_Operation import Add_Money
 from Packages.Operation_Package.Withdraw_Money_Operation import Withdraw_Money
 from Packages.Operation_Package.Close_Account_Operation import Close_Account
 from Packages.Operation_Package.Transfer_Money_Operation import Transfer_Money
 from Packages.Operation_Package.Transcation_Record_Operation import Transaction_Record
+from Packages.Validation_Package.User_Detail_Validation import Check_User_Name
+from Packages.Validation_Package.User_Detail_Validation import Check_User_age
+from Packages.Validation_Package.User_Detail_Validation import Check_User_Password
+
 
 Accounts=[
-    Account(101,123,"Mohit Patel",20000,0,0,0),
-    Account(102,456,"Raj Patel",15000,0,0,0),
-    Account(103,789,"Keval Patel",10000,0,0,0),
+    Account(101,123,"Mohit Patel",20000,0,0,0,"SBI"),
+    Account(102,456,"Raj Patel",15000,0,0,0,"SBI"),
+    Account(103,789,"Keval Patel",10000,0,0,0,"SBI"),
 ]
 
-A1=Account(104,789,"Meet Patel",50000,0,0,0)
+A1=Account(104,789,"Meet Patel",50000,0,0,0,"SBI")
 
+B1=Bank("SBI","Rajkot-Kalawad Road",1000000,Accounts)
 
-for i in range(0,len(Accounts),1):
-    Accounts[i].Show_Account_Detail()
 
 
 User_input=0
+account_num=2501
 
 
 while(User_input!=9):
     print("\n+++++++++++++++++++++++++\n")
     print("1 For User Login : ")
-    print("2 For Exit : ")
+    print("2 For Create Account : ")
+    print("3 For Exit : ")
     print("\n+++++++++++++++++++++++++\n")
     User_input=int(input())
 
@@ -87,6 +93,7 @@ while(User_input!=9):
                 Transaction_Record(Accounts,ans)
             elif User_input2==6:
                 print("Take Loan :")
+
             elif User_input2==7:
                 print("Exit : ")
                 User_input2=9
@@ -99,6 +106,20 @@ while(User_input!=9):
             print("UserName and Password Wrong  Try Again : ")
             print("\n--------------------------\n")
 
+    elif User_input==2:
+        print("Create Account : ")
+        print("\n-------------------------\n")
+        ac_name=Check_User_Name()
+        ac_age=Check_User_age()
+        ac_pass=Check_User_Password()
+        Account(103,789,"Keval Patel",10000,0,0,0,"SBI"),
+        Accounts.append(Account(account_num,ac_pass,ac_name,0,0,0,0,"SBI"))
+        print("Account Created Successfully : ")
+        print("Account Detailed : ")
+        print(f"Account Number : {account_num}")
+        print(f"Account Holder Name : {ac_name}")
+        account_num+=1
+        print("\n-------------------------\n")
     else:
         print("Exit : ")
         User_input=9

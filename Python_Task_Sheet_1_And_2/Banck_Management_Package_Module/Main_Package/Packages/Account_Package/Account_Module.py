@@ -1,5 +1,5 @@
 class Account:
-    def __init__(self,Account_Number,Account_Password,Account_Name,Account_Balance,Account_Transfer_Money,Account_Withdraw_Money,Account_Add_Money):
+    def __init__(self,Account_Number,Account_Password,Account_Name,Account_Balance,Account_Transfer_Money,Account_Withdraw_Money,Account_Add_Money,Bank_Name):
         self.Account_Number=Account_Number
         self.Account_Password=Account_Password
         self.Account_Name=Account_Name
@@ -7,6 +7,7 @@ class Account:
         self.Account_Transfer_Money=Account_Transfer_Money
         self.Account_Withdraw_Money=Account_Withdraw_Money
         self.Account_Add_Money=Account_Add_Money
+        self.Bank_Name=Bank_Name
         self.Transaction_list=list()
 
     def Show_Account_Detail(self):
