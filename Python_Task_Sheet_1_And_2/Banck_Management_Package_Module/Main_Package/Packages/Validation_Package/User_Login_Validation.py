@@ -12,8 +12,3 @@ def Login_Validation(Accounts):
     return -1
 
 
-def Ammount_Validation(money):
-    if money>=1:
-        return 1
-    else:
-        return -1

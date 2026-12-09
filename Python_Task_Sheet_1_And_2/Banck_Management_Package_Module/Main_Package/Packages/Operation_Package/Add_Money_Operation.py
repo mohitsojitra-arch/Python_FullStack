@@ -1,4 +1,4 @@
-from Packages.Validation_Package.User_Validation import Ammount_Validation
+from Packages.Validation_Package.Ammount_Validation import Ammount_Validation
 
 
 def Add_Money(Accounts,User_index):
@@ -11,4 +11,4 @@ def Add_Money(Accounts,User_index):
         Accounts[User_index].Account_Balance+=amt
         print(f"Ammount Successfully Add : {amt}")
     else:
-        print("InValid Valid Ammount : ")
+        print("InValid  Ammount : ")

@@ -14,17 +14,18 @@
 # Use postgresql as database
 
 from Packages.Account_Package.Account_Module import Account
-from Packages.Validation_Package.User_Validation import Login_Validation
-from Packages.Operation_Package.Account_Operation import Add_Money
-
-
+from Packages.Validation_Package.User_Login_Validation import Login_Validation
+from Packages.Operation_Package.Add_Money_Operation import Add_Money
+from Packages.Operation_Package.Withdraw_Money_Operation import Withdraw_Money
+from Packages.Operation_Package.Close_Account_Operation import Close_Account
+from Packages.Operation_Package.Transfer_Money_Operation import Transfer_Money
+from Packages.Operation_Package.Transcation_Record_Operation import Transaction_Record
 
 Accounts=[
     Account(101,123,"Mohit Patel",20000,0,0,0),
     Account(102,456,"Raj Patel",15000,0,0,0),
     Account(103,789,"Keval Patel",10000,0,0,0),
 ]
-
 
 A1=Account(104,789,"Meet Patel",50000,0,0,0)
 
@@ -73,12 +74,17 @@ while(User_input!=9):
                 Add_Money(Accounts,ans)
             elif User_input2==2:
                 print("WithDrawl Money :")
+                Withdraw_Money(Accounts,ans)
             elif User_input2==3:
                 print("Close Account : ")
+                Close_Account(Accounts,ans)
+                User_input2=9
             elif User_input2==4:
                 print("Transfer Ammount :")
+                Transfer_Money(Accounts,ans)
             elif User_input2==5:
                 print("Transcation Record Detailed :")
+                Transaction_Record(Accounts,ans)
             elif User_input2==6:
                 print("Take Loan :")
             elif User_input2==7:
