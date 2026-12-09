@@ -15,6 +15,7 @@
 
 from Packages.Account_Package.Account_Module import Account
 from Packages.Validation_Package.User_Validation import Login_Validation
+from Packages.Operation_Package.Account_Operation import Add_Money
 
 
 
@@ -47,11 +48,47 @@ while(User_input!=9):
 
         ans=Login_Validation(Accounts)
 
-        if ans:
+        User_input2=0
+
+        if ans>=0:
             print("\n--------------------------\n")
             print("Login Successfully : ")
+            print("\n--------------------------\n")   
+
+        while(User_input2!=9 and ans>=0):
+            print()
             print("\n--------------------------\n")
-        else:
+            print("1 For  Add Money : \n")
+            print("2 For Withdrawl Money : \n")
+            print("3 For Close Account : \n")
+            print("4 For Transfer Amount : \n")
+            print("5 For Transaction Recorad Detailed : \n")
+            print("6 For Take Loan : \n")
+            print("7 For Exit : \n")
+            print("\n--------------------------\n")
+            User_input2=int(input())
+
+            if User_input2==1:
+                print("Add Money : ")
+                Add_Money(Accounts,ans)
+            elif User_input2==2:
+                print("WithDrawl Money :")
+            elif User_input2==3:
+                print("Close Account : ")
+            elif User_input2==4:
+                print("Transfer Ammount :")
+            elif User_input2==5:
+                print("Transcation Record Detailed :")
+            elif User_input2==6:
+                print("Take Loan :")
+            elif User_input2==7:
+                print("Exit : ")
+                User_input2=9
+            else:
+                print("Enter Valid Operation : ")
+
+   
+        if ans==-1:
             print("\n--------------------------\n")
             print("UserName and Password Wrong  Try Again : ")
             print("\n--------------------------\n")

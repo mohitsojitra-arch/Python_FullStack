@@ -7,6 +7,13 @@ def Login_Validation(Accounts):
 
     for i in range(0,len(Accounts),1):
         if Accounts[i].Account_Number==ac_number and Accounts[i].Account_Password==ac_password:
-            return True
+            return i
 
-    return False
+    return -1
+
+
+def Ammount_Validation(money):
+    if money>=1:
+        return 1
+    else:
+        return -1
