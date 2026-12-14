@@ -24,6 +24,7 @@ def Transfer_Money(Accounts,User_index):
                             print("\n----------------------------------") 
                             print("| Account Number Is Correct :    |")
                             print("----------------------------------\n")  
+                            Receiver_address=i
                             check_account=False
                             break
                     else:
@@ -44,7 +45,7 @@ def Transfer_Money(Accounts,User_index):
 
             try:
                 print("\n------------------------------------------------------------")
-                ac_ammount=int(input(f"| Enter Ammount : [Current Balance :  {Accounts[User_index].Account_Balance}]"))
+                ac_ammount=int(input(f"| Enter Ammount : [Current Balance :  {Accounts[User_index].Account_Balance}] : "))
                 print("------------------------------------------------------------\n")
 
                 if Ammount_Validation(ac_ammount)==1:
@@ -54,6 +55,7 @@ def Transfer_Money(Accounts,User_index):
                             check_balancee=False
                             current_amt=Accounts[User_index].Account_Balance
                             Accounts[User_index].Account_Balance-=ac_ammount
+                            Accounts[Receiver_address].Account_Balance+=ac_ammount
                             print(f"| Final Balance : {Accounts[User_index].Account_Balance}")
                             print("-------------------------------------\n") 
 

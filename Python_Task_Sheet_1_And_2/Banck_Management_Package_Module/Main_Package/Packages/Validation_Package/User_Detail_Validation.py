@@ -47,7 +47,7 @@ def Check_User_Password():
         
         check_password=True
         while check_password:
-            print("Enter Password :  ( Total 8 Character + Digit + UpperCase + LowerCase + Special Character  + Not Allowed Space : )")
+            print("Enter Password :  ( Total 8 Character + Digit + UpperCase + LowerCase + Special Character(!,@,#,$,&,*)  + Not Allowed Space : )")
             password=input()
             print("\n----------------------\n")
 
@@ -75,7 +75,7 @@ def Check_User_Password():
                     pass_ALPHA=True
                 elif i>='0' and i<='9':
                     pass_num=True
-                elif i!=" ":
+                elif i=='!' or i=='@' or i=='#' or i=='$' or i=='&' or i=='*':
                     pass_unique_character=True
 
             if pass_alpha and pass_ALPHA and pass_num and pass_unique_character and check_password and check_space:

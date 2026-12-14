@@ -4,8 +4,6 @@ def Login_Validation(Accounts):
     user_index=0
 
     while check_ac_number:
-        
-
         try:
             ac_number=int(input("Enter Account Number : "))
 
@@ -22,7 +20,7 @@ def Login_Validation(Accounts):
                 print("----------------------------\n")
         except:
           print("\n----------------------------")
-          print("| Enter Only Number :      |")
+          print("| Enter Only Number12345 :      |")
           print("----------------------------\n")
         
 
@@ -37,12 +35,12 @@ def Login_Validation(Accounts):
 
 
         if  Accounts[user_index].Account_Password==ac_password:
-            return i
+            return user_index
         else:
             print("\n----------------------------")
             print("| Wrong Password :         |")
             print("----------------------------\n")
-            check_ac_number=True
+            check_ac_password=True
 
     return -1
 
