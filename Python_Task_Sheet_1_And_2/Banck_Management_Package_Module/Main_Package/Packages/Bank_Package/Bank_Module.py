@@ -4,6 +4,7 @@ class Bank:
         self.Bank_Address=Bank_Address
         self.Bank_Balance=Bank_Balance
         self.Bank_All_User=list()
+        self.Loan_Id=4573
 
         for i in range(0,len(Accounts),1):
             if Accounts[i].Bank_Name==self.Bank_Name:

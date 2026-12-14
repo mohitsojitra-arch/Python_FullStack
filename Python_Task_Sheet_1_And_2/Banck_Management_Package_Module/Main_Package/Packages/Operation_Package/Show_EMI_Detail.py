@@ -1,0 +1,11 @@
+def Show_EMI_Detail(Accounts,User_index):
+    print("\n----------------------------\n")
+    print(f"| Loan Id : {Accounts[User_index].Loan_id}")
+    print(f"| Total Loan Ammount : {Accounts[User_index].Loan}")
+    print(f"| EMI Total Ammount (EMI+Loan) : {Accounts[User_index].final_EMI_Ammount}")
+    print(f"| EMI Total Years : {Accounts[User_index].EMI_Plan_1}")   
+    print(f"| EMI Total Months : {Accounts[User_index].EMI_Plan_1*12}")  
+    print(f"| EMI One Time Pay Ammount : {Accounts[User_index].One_Time_Pay_Money}")
+    print(f"| Reaming EMI Money : {Accounts[User_index].Reaming_Money}")
+    print(f"| Reaming EMI Months : {Accounts[User_index].Reaming_Months}")
+    print("\n----------------------------\n")

@@ -2,16 +2,24 @@ def Check_User_Name():
     check_name=True
 
     while check_name:
-        print("Enter Name : (Minimum 4 Character Name)")
+        print("Enter Name : (Minimum 4 Character Name : Allowed Only One Space : )")
         name=input()
         print("\n----------------------\n")
-        name.strip()
-        if name=="" or len( name)<=3:
-            check_name=True
-            print("Enter Valid Name :")
-            print("\n----------------------\n")
-        else:
-            return name
+        name=name.strip()
+        space=0
+        
+        for i in name:
+            if i ==" ":
+                space+=1
+        
+        if space==1:
+            if name=="" or len(name)<=3:
+                check_name=True
+                print("Enter Valid Name :")
+                print("\n----------------------\n")
+            else:
+                return name
+
         
 
 def Check_User_age():
@@ -39,7 +47,7 @@ def Check_User_Password():
         
         check_password=True
         while check_password:
-            print("Enter Password :  ( Total 8 Character + Digit + UpperCase + LowerCase + Special Character : )")
+            print("Enter Password :  ( Total 8 Character + Digit + UpperCase + LowerCase + Special Character  + Not Allowed Space : )")
             password=input()
             print("\n----------------------\n")
 
@@ -48,9 +56,17 @@ def Check_User_Password():
             pass_num=False 
             pass_unique_character=False
             check_len=False
+            check_space=False
 
             if len(password)<8:
                 check_len=True
+            
+            for i in password:
+                if i==" ":
+                    check_space=False
+                    break
+            else:
+                check_space=True
             
             for i in password:
                 if i>='a' and i<='z':
@@ -62,7 +78,7 @@ def Check_User_Password():
                 elif i!=" ":
                     pass_unique_character=True
 
-            if pass_alpha and pass_ALPHA and pass_num and pass_unique_character and check_password:
+            if pass_alpha and pass_ALPHA and pass_num and pass_unique_character and check_password and check_space:
                 return password
             else:
                 check_password=True
