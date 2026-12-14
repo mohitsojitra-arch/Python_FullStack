@@ -134,8 +134,8 @@ while User_input != 3:
                     Print_Detail(Accounts,ans)
 
                 elif User_input2 == 3:
-                    Close_Account(Accounts, ans)
                     Print_Detail(Accounts,ans)
+                    Close_Account(Accounts, ans)
                     User_input2 = 9
 
                 elif User_input2 == 4:
