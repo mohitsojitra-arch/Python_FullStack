@@ -1,0 +1,29 @@
+Module - 1
+
+Classes & ObjectsCreate a Student class with name, age, and course. Create 3 objects and display their information.
+
+
+init ConstructorCreate an Employee class with name, salary, and department. Initialize them using init().
+
+
+Instance vs Class VariablesAdd a class variable company_name to Employee. Create multiple employees and demonstrate the differencebetween instance and class variables.
+
+
+Instance, Class & Static MethodsAdd display_info() as an instance method, change_company() as a class method, and is_valid_salary() as a staticmethod to Employee.
+
+
+Encapsulation & PropertiesCreate a BankAccount class where balance cannot be directly changed to a negative value. Use @property tovalidate it.
+
+
+InheritanceCreate Person as a parent class with Student and Teacher child classes. Give Person common attributes and let eachchild have its own method.
+
+
+super()Create Employee → Developer → SeniorDeveloper and use super() to initialize parent attributes.
+
+
+CompositionCreate Car containing an Engine object. Car should use composition instead of inheriting from Engine.
+
+
+Data ClassesConvert a normal Product class into a Python @dataclass with name, price, and quantity.
+
+Basic SQL + OOPCreate a products SQL table and write Python code to insert, fetch, update, and delete a product.
