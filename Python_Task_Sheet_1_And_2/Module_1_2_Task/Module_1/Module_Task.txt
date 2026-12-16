@@ -9,6 +9,7 @@ init ConstructorCreate an Employee class with name, salary, and department. Init
 Instance vs Class VariablesAdd a class variable company_name to Employee. Create multiple employees and demonstrate the differencebetween instance and class variables.
 
 
+
 Instance, Class & Static MethodsAdd display_info() as an instance method, change_company() as a class method, and is_valid_salary() as a staticmethod to Employee.
 
 
@@ -16,6 +17,7 @@ Encapsulation & PropertiesCreate a BankAccount class where balance cannot be dir
 
 
 InheritanceCreate Person as a parent class with Student and Teacher child classes. Give Person common attributes and let eachchild have its own method.
+
 
 
 super()Create Employee → Developer → SeniorDeveloper and use super() to initialize parent attributes.
