@@ -1,0 +1,45 @@
+Module- 2
+
+11. Magic Methods
+Create a Product class and implement str(), repr(), and eq(). Compare two products and display them
+properly.
+
+
+12. Operator Overloading
+Create a Money class and implement +, -, ==, >, and < so two money objects can be compared and calculated.
+
+
+13. Inheritance + Polymorphism
+Create Payment with CreditCardPayment, UPIPayment, and PayPalPayment. Each implements pay() differently. Call
+pay() without checking the concrete type.
+
+
+14. Abstract Base Class
+Create an abstract Notification class with send(). Implement EmailNotification, SMSNotification, and
+PushNotification.
+
+15. Multiple Inheritance + MRO
+Create LoggerMixin with log(), SerializableMixin with serialize(), and User. Create a class inheriting from all three
+and inspect Python’s MRO.
+
+16. Repository Pattern + SQL
+Create User and UserRepository. Implement create(), get_by_id(), get_all(), update(), and delete().
+
+
+17. SQL Relationships
+Create customers, orders, order_items, and products. Write SQL to find a customer’s orders, products in an order,
+order total, and most expensive order.
+
+
+18. OOP + SQL Relationships
+Create Customer, Order, OrderItem, and Product objects loaded from SQL so customer.orders, order.items, and item.product work.
+
+
+
+19. Factory Method
+Create PaymentFactory that returns the appropriate payment object for card, upi, or paypal.
+
+
+20. Mini E-Commerce System
+Combine classes, encapsulation, inheritance, polymorphism, composition, magic methods, factory, and SQL to let a
+customer add products to a cart andw place an order.
