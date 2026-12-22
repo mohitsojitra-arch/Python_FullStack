@@ -1,0 +1,50 @@
+21. SOLID Refactoring
+Refactor a large OrderService that handles orders, payments, emails, database operations, and discounts using SRP,
+OCP, and DIP.
+
+
+22. Strategy Pattern + Polymorphism
+Create DiscountStrategy with NoDiscount, PercentageDiscount, and FixedDiscount. Let an order use any strategy
+without changing its own code.
+
+
+23. Dependency Injection
+Create OrderService that receives Repository, PaymentService, and NotificationService through its constructor
+instead of creating them internally.
+
+
+24. Transaction Management + SQL
+Implement create order → create order items → process payment → update order status. If any database operation
+fails, roll back the entire transaction.
+
+
+25. Advanced SQL
+Using the e-commerce database, write queries for top 5 customers by spending, top 5 products by sales, monthly
+revenue, customers who never ordered, products never purchased, and average order value.
+
+
+26. SQL Optimization
+Take a slow query involving customers, orders, order_items, and products. Use EXPLAIN/EXPLAIN ANALYZE and add
+appropriate indexes. Explain why each index helps.
+
+
+27. Complete Repository + Service Architecture
+Design API → Service → Repository → SQL Database and implement CRUD for Customer, Product, and Order.
+
+
+28. Plugin-Style Payment System
+Support Stripe, PayPal, Razorpay, and UPI. New providers must be addable without modifying core order-processing
+code.
+
+
+29. Full OOP + SQL Interview Project
+Build a Job & Interview Management System with Company, Job, Candidate, Interview, and InterviewFeedback.
+Include OOP, SQL relationships, CRUD, repository, service layer, inheritance, polymorphism, composition, factory,
+and transactions.
+
+
+30. Final Design Challenge
+Build from scratch a system where companies create jobs, candidates apply, recruiters shortlist and schedule
+interviews, interviewers submit scores/feedback, and the system calculates scores and maintains interview history.
+Design classes/schema yourself and apply SOLID, patterns, optimized SQL, transactions, validation, and error
+handling.
